@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#7a1f36">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Casting Desk">
+<title>Casting Desk</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+<div class="bar"><h1>Casting Desk</h1><button id="refresh" type="button" hidden>Refresh</button></div>
+<p id="updated" role="status"></p>
+</header>
+<main>
+<p id="message" class="message" role="alert" hidden></p>
+<form id="setup" hidden>
+<h2>Connect this phone</h2>
+<p>Paste your read-only GitHub key. It is saved on this phone only.</p>
+<label for="key">GitHub key</label>
+<input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
+<button class="primary" type="submit">Connect</button>
+</form>
+<div id="content"></div>
+</main>
+<footer id="foot" hidden><button id="forget" type="button">Remove the key from this phone</button></footer>
+<noscript>This page needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
